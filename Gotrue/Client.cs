@@ -667,7 +667,6 @@ namespace Supabase.Gotrue
 			if (session == null)
 			{
 				CurrentSession = null;
-				NotifyAuthStateChange(SignedOut);
 				return;
 			}
 
